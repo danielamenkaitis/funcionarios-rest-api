@@ -1,0 +1,36 @@
+#GET – Somente realiza busca/leitura das informações de um servidor (DB)
+GET http://localhost:8000/func/v1/11
+
+###
+#GET – Somente realiza busca/leitura das informações de um servidor (DB)
+GET http://localhost:8000/func/v1
+
+###
+#POST - ENVIAR dados para servidor CRIAR algo
+POST http://localhost:8000/func/v1/
+Content-Type: application/json
+
+{
+  "id":0,
+  "nome": 	"ZAZA Almeida",
+  "cargo": 		"Analista de Sistema",
+  "salario": 		"11.235.45",
+  "data_contratacao":	"2025-10-02"
+}
+
+###
+#PUT - MODIFICAR dados (substitui dados antigos pelos novos)
+PUT http://localhost:8000/func/v1/10
+content-type: application/json
+
+{
+  "id": 2,
+  "nome": 	"Joana Celeste",
+  "cargo": 		"Analista de Suporte I)",
+  "salario": 		"4.235.48",
+  "data_contratacao":	""
+}
+
+###
+#DELETE - REMOVER/ EXCLUIR dados servidor (DB)
+DELETE http://localhost:8000/func/v1/7
